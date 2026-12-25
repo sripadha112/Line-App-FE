@@ -55,7 +55,7 @@
   
   <!-- Privacy Policy -->
   <url>
-    <loc>https://kedulz.com/privacy-policy</loc>
+    <loc>https://kedulz.com/privacy-policy.html</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -64,7 +64,7 @@
   
   <!-- Terms and Conditions -->
   <url>
-    <loc>https://kedulz.com/terms-and-conditions</loc>
+    <loc>https://kedulz.com/terms-and-conditions.html</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
