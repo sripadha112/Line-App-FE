@@ -5,6 +5,8 @@ const path = require('path');
 const filesToCopy = [
   'robots.txt',
   'sitemap.xml',
+  'privacy-policy.html',
+  'terms-and-conditions.html',
   '.htaccess',
   'browserconfig.xml',
   'seo-check.html',
@@ -138,6 +140,14 @@ if (fs.existsSync(assetsDir)) {
   }
 } else {
   console.log('⚠️  Assets folder not found');
+}
+
+// Copy the GitHub Pages custom domain file from the project root.
+const cnameSource = path.join(__dirname, '..', 'CNAME');
+const cnameDestination = path.join(distDir, 'CNAME');
+if (fs.existsSync(cnameSource)) {
+  fs.copyFileSync(cnameSource, cnameDestination);
+  console.log('✅ Copied: CNAME');
 }
 
 // Smart merge of index.html: Keep Expo's script tags but add our SEO content
